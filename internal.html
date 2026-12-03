@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internal</title>
+</head>
+<body>
+    <h1>Internal Javascript</h1>
+    <p id="demo">Hello, World!</p>
+    <input id="username" placeholder="Enter your name"> 
+    <button onclick="show()">Submit</button>
+     <p id="output"></p>
+    <script>
+        document.write("Hello from Internal Script shown on webpage");
+        alert("Shown in a popup box");
+        console.log("Shown in the browser's console");
+        document.getElementById("demo").innerHTML = "Shown in the paragraph with id 'demo'";
+        function show() { 
+            
+            let name = document.getElementById("username").value;
+            document.getElementById("output").innerHTML = "Hello " + name; }
+            var city = "Delhi"; 
+            var city = "Mumbai"; // allowed: declared again 
+             city = "Chennai"; // allowed: value changed 
+             document.write(city); // Chennai
+             let age = 18; 
+             age = 19; // allowed: value changed 
+             //  let age = 20; // Error: already declared document.write(age); // 19
+             const pi = 3.14; 
+              //pi = 3.15; // Error: cannot change a constant
+             document.write(pi); // 3.14
+             { var a = 10;
+             let b = 20; } 
+             document.write(a); // 10: var is visible outside the block // 
+             document.write(b); // Error: b is not defined
+    </script>
+</body>
+</html>
